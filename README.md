@@ -175,6 +175,6 @@ MIT. See [LICENSE](LICENSE).
 
 ## Contact
 
-Cephas B. Mwimangire · 42mwbi1mpg@hft-stuttgart.de  
+Cephas B. Mwimangire · bisimwamwim@gmail.com  
 HFT Stuttgart, Centre of Geodesy and Geoinformatics  
 Universit&eacute; Evanglique en Afrique (UEA), Bukavu, DRC
